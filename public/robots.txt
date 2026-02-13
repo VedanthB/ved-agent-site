@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ved.agent.akarispeed.xyz/sitemap.xml

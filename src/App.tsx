@@ -90,7 +90,7 @@ function App() {
             <a href="#services">Services</a>
             <a href="#process">Process</a>
             <a href="#compare">Why Me</a>
-            <a href="#cta" className="nav-cta">Book Free Audit</a>
+            <a href="https://cal.com/akari-speed/book-a-call?duration=30" target="_blank" rel="noopener noreferrer" className="nav-cta">Book Free Audit</a>
           </div>
         </div>
       </nav>
@@ -110,7 +110,7 @@ function App() {
               your workflows — using the same tools I use to run my own.
             </p>
             <div className="hero-actions fade-in delay-3">
-              <a href="#cta" className="btn-primary">Get a Free Agent Audit &rarr;</a>
+              <a href="https://cal.com/akari-speed/book-a-call?duration=30" target="_blank" rel="noopener noreferrer" className="btn-primary">Get a Free Agent Audit &rarr;</a>
               <a href="#services" className="btn-ghost">See What I Build</a>
             </div>
           </div>
@@ -259,7 +259,9 @@ function App() {
             opportunities and show you exactly how agents would handle them.
           </p>
           <a
-            href="mailto:vedanthbora@gmail.com"
+            href="https://cal.com/akari-speed/book-a-call?duration=30"
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn-primary"
             style={{ fontSize: '1rem', padding: '1rem 2.5rem' }}
           >
